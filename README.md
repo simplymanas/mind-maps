@@ -12,6 +12,26 @@ My blog for the freemind https://dzone.com/articles/mind-map-guide-for-your-firs
 
 Below are the mindmaps or notes taken by me while reading articles, attending trainings and reading books.
 
+## Contents
+
+| Mindmap | Format |
+|---|---|
+| [SOLID Principle](#solid-principle) | image |
+| [Software Design Concepts](#software-design-concepts) | image |
+| [Spring Framework](#spring-framework) | image |
+| [AWS Technical Essential](#aws-technical-essential) | image |
+| [Architecting on AWS](#architecting-on-aws) | image |
+| [Caching](#caching) | image |
+| [How Web Works](#how-web-works) | image |
+| [Security Part1](#security-part1), [Part2](#security-part2), [Full](#security-full) | image, PDF |
+| [Code Quality](#code-quality) | image |
+| [Choose a Right Data Store](#choose-a-right-data-store) | PDF |
+| [Large Language Models (LLM)](#large-language-models-llm) **new** | image, text outline, FreeMind source |
+
+**Coming next:** RAG in depth, AI Agents & MCP, Prompt engineering, Security for LLM apps, System design fundamentals. See the full [backlog](docs/BACKLOG.md).
+
+**Want to know how the maps are made, or add one?** Read [About this project](docs/PROJECT.md).
+
 
 ## SOLID Principle
 
@@ -66,15 +86,32 @@ Below are the mindmaps or notes taken by me while reading articles, attending tr
 
 ## Security Full
 
-[Security Full PDF download]()
+[Security Full PDF download](software/SecurityMustKnowFull.pdf)
 
 
 ## Code Quality
 ![Code Quality](https://github.com/simplymanas/mind-maps/blob/master/software/CodeQualityByManas.png)
 
 
+## Choose a Right Data Store
+
+[Choose a Right Data Store PDF download](software/ChooseARightDataStore.pdf)
+
+
+## Large Language Models (LLM)
+![Large Language Models](software/LargeLanguageModels.png)
+
+[Text outline](software/LargeLanguageModels.md) · [FreeMind source](software/LargeLanguageModels.mm) · [SVG](software/LargeLanguageModels.svg)
+
+
+## About the project and what's next
+
+- [About this project](docs/PROJECT.md): how the repo is organised, the map style, and how to add a new map
+- [Backlog](docs/BACKLOG.md): the maps planned next
+
+
 [//]:# (https://github.com/simplymanas/mind-maps/blob/master/software/Software%20Developer.pdf)
 
 All note by
 Manas Ranjan Dash
-find it on my [blog](manasdash.thoughts2share.in)
+find it on my [blog](https://manasdash.thoughts2share.in)
