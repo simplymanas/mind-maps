@@ -45,6 +45,7 @@ mind-maps/
 | Choose a Right Data Store | `ChooseARightDataStore.pdf` | no |
 | Software Developer | `Software Developer.pdf` (hidden from the README for now) | no |
 | **Large Language Models (LLM)** | `LargeLanguageModels.png`, `.svg`, `.md` | **yes**: `LargeLanguageModels.mm` |
+| **Evals: evaluating LLM apps** | `LLMEvals.png`, `.svg`, `.md` | **yes**: `LLMEvals.mm` |
 
 The older maps were drawn in [FreeMind](https://freemind.sourceforge.io/) and only their exports were
 committed. The LLM map is the first one with its source in the repo, so it can be edited and

@@ -62,3 +62,4 @@ Gaps next to the existing design, web, caching and AWS maps.
 | Map | Date |
 |---|---|
 | Large Language Models (LLM), [`software/LargeLanguageModels.mm`](../software/LargeLanguageModels.mm) | 2026-12-26 |
+| Evals: evaluating LLM apps, [`software/LLMEvals.mm`](../software/LLMEvals.mm) | 2027-01-01 |
