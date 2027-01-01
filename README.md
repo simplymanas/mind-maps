@@ -26,7 +26,8 @@ Below are the mindmaps or notes taken by me while reading articles, attending tr
 | [Security Part1](#security-part1), [Part2](#security-part2), [Full](#security-full) | image, PDF |
 | [Code Quality](#code-quality) | image |
 | [Choose a Right Data Store](#choose-a-right-data-store) | PDF |
-| [Large Language Models (LLM)](#large-language-models-llm) **new** | image, text outline, FreeMind source |
+| [Large Language Models (LLM)](#large-language-models-llm) | image, text outline, FreeMind source |
+| [Evals: evaluating LLM apps](#evals-evaluating-llm-apps) **new** | image, text outline, FreeMind source |
 
 **Coming next:** RAG in depth, AI Agents & MCP, Prompt engineering, Security for LLM apps, System design fundamentals. See the full [backlog](docs/BACKLOG.md).
 
@@ -102,6 +103,12 @@ Below are the mindmaps or notes taken by me while reading articles, attending tr
 ![Large Language Models](software/LargeLanguageModels.png)
 
 [Text outline](software/LargeLanguageModels.md) · [FreeMind source](software/LargeLanguageModels.mm) · [SVG](software/LargeLanguageModels.svg)
+
+
+## Evals: evaluating LLM apps
+![Evals: evaluating LLM apps](software/LLMEvals.png)
+
+[Text outline](software/LLMEvals.md) · [FreeMind source](software/LLMEvals.mm) · [SVG](software/LLMEvals.svg)
 
 
 ## About the project and what's next
